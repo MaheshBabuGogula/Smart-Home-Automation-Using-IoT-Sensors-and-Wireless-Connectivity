@@ -1,0 +1,2 @@
+# Smart-Home-Automation-Using-IoT-Sensors-and-Wireless-Connectivity
+IoT-based Smart Home Automation and Security System simulated using Cisco Packet Tracer. Integrates smart lights, fans, AC, doors, windows, motion detectors, CCTV, sirens, trip sensors, garage doors, and power meters through a central Home Gateway for wireless connectivity, remote monitoring, appliance control, security, and energy management.
